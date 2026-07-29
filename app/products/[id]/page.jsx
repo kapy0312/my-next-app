@@ -38,6 +38,7 @@ export default async function ProductPage({ params }) {
     <div>
       <h1>{product.name}</h1>
       <p>商品編號: {id}</p>
+      <p>價格: NT$ {product.price}</p>
     </div>
   );
 }
